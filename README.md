@@ -1,23 +1,21 @@
-# Internal Knowledge RAG Chatbot
+# RAG Chatbot
 
-Enterprise-grade Retrieval-Augmented Generation chatbot built with Streamlit and LangChain. Vectorizes internal company knowledge via Pinecone.
+Retrieval-Augmented Generation chatbot. Uses Streamlit, LangChain, and Pinecone to search internal company knowledge.
 
 ## Architecture
-- **Language**: Python 3.11+
-- **Framework**: Streamlit
-- **LLM Engine**: LangChain & OpenAI
-- **Vector Database**: Pinecone
+- Language: Python 3.11+
+- Framework: Streamlit
+- LLM Engine: LangChain & OpenAI
+- Vector Database: Pinecone
 
-## Infrastructure
-This service is fully containerized and includes a CI/CD pipeline.
+## Setup
 
-### Running Locally with Docker
+Run locally with Docker:
 ```bash
 docker-compose up --build
 ```
 
-### Running Tests
-We use Pytest for continuous integration.
+Run tests:
 ```bash
 pytest tests/
 ```
