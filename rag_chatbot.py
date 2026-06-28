@@ -9,7 +9,6 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-# Configuration
 PINECONE_INDEX_NAME = os.getenv("PINECONE_INDEX_NAME", "internal-company-wiki")
 OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
 

@@ -1,3 +1,3 @@
-﻿# rag_chatbot
+# Internal Knowledge RAG Chatbot
 
-This is a portfolio project showcasing AI automation and data engineering capabilities.
+A Retrieval-Augmented Generation (RAG) chatbot built with Streamlit and LangChain. It embeds company documents into a Pinecone vector database to answer employee queries using source-backed context.
