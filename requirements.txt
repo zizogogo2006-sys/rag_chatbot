@@ -1,0 +1,6 @@
+streamlit
+langchain-openai
+langchain-pinecone
+langchain
+python-dotenv
+pytest
